@@ -1,3 +1,12 @@
+# ARCHIVED! Use https://changedetection.io/plugins
+
+See https://changedetection.io/plugins and https://github.com/dgtlmoon/changedetection.io-osint-processor
+
+
+This was an experimental plugin but is replaced by the much better plugin above!
+
+
+
 # ChangeDetection.io DNS Monitoring Plugin
 
 A plugin for [ChangeDetection.io](https://github.com/dgtlmoon/changedetection.io) that provides comprehensive DNS zone monitoring to detect changes in domain DNS configurations.
